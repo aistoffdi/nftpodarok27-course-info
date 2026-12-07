@@ -40,6 +40,27 @@
     footer b { color:#eee8fa; font-weight:750 }
     @media(min-width:450px) { .gift { min-height:197px } }
     @media(prefers-reduced-motion:reduce) { .action { transition:none } }
+    .facts { margin:13px 0 0; color:#d5c6fd; font-size:14px; font-weight:700 }
+    h2 { margin:0 0 10px; font-size:clamp(23px,5vw,29px); line-height:1.13; letter-spacing:-.03em }
+    .chapter { margin:30px 0 }
+    .chapter p { margin:0; color:#ded9e7 }
+    .author { display:grid; grid-template-columns:minmax(116px,42%) 1fr; gap:clamp(15px,4vw,25px); align-items:center }
+    .portrait { position:relative; isolation:isolate; overflow:hidden; background:#271925; border-radius:15px; aspect-ratio:9/16; width:100% }
+    .poster { position:absolute; inset:0; display:flex; flex-direction:column; justify-content:space-between; padding:14px 12px; background:linear-gradient(180deg,#271322c4,transparent 28%,transparent 50%,#1a0c1a 100%),url("assets/intro-poster.jpg") center/cover }
+    .poster b { max-width:9ch; font-size:clamp(17px,4.7vw,23px); line-height:1.08; letter-spacing:-.03em }
+    .poster span { font-size:12px; color:#fff1d2; font-weight:750 }
+    .portrait video { width:100%; height:100%; object-fit:contain; background:#100e14; display:block }
+    [hidden] { display:none !important }
+    .author p { font-size:15px }
+    .ledger { padding:19px; border-radius:16px; background:#282331 }
+    .ledger p { color:#e7e0ef }
+    .ledger b { color:var(--lime) }
+    .topics { padding:0; margin:4px 0 0; list-style:none; counter-reset:topic }
+    .topics li { counter-increment:topic; display:grid; grid-template-columns:28px 1fr; column-gap:9px; padding:12px 0; border-top:1px solid #403a48; color:var(--muted); font-size:15px }
+    .topics li::before { content:counter(topic,decimal-leading-zero); font-variant-numeric:tabular-nums; color:#cbbaee; font-weight:750 }
+    .topics strong { color:#f8f6fc }
+    .quiet-link { display:inline-flex; min-height:44px; align-items:center; color:var(--lime); font-weight:700; text-underline-offset:4px }
+    @media(min-width:450px) { .author { grid-template-columns:175px 1fr } }
   </style>
 </head>
 <body>
@@ -53,12 +74,56 @@
       <figcaption class="identity"><strong>Plush Pepe</strong><small>Yellow Hug</small></figcaption>
     </figure>
     <h1>Темка<br><span>на подарках</span></h1>
-    <p class="intro">Весь путь подарка в одном PDF. Разберём, что команда делает после пополнения и как считает результат после продажи.</p>
+    <p class="intro">Что происходит между пополнением и продажей NFT-подарка? Мы недавно нашли механику, которую проверяем на своих деньгах. В курсе пройдём один полный круг вместе — от подготовки до подсчёта результата.</p>
+    <p class="facts">С телефона или ПК · PDF и видеоуроки в подготовке · 18+</p>
+    <a class="quiet-link" href="#inside">Посмотреть, что внутри ↓</a>
+
+    <section class="chapter author" aria-labelledby="author-title">
+      <div class="portrait" data-video-src="">
+        <div class="poster"><span>Видео готовится</span><b>О курсе из первых рук</b></div>
+        <video hidden controls playsinline preload="metadata" aria-label="Обращение автора о курсе" poster="assets/intro-poster.jpg"></video>
+      </div>
+      <div>
+        <h2 id="author-title">Слово автору</h2>
+        <p>Покажу, как выглядит работа изо дня в день. Объясню, зачем мы повторяем одну последовательность и что записываем, даже когда круг закончился в минус.</p>
+      </div>
+    </section>
+
+    <section class="chapter" id="inside" aria-labelledby="inside-title">
+      <h2 id="inside-title">Один круг, шаг за шагом</h2>
+      <ol class="topics">
+        <li><div><strong>Подготовка.</strong> Разберём, какие аккаунты и инструменты нужны, что проверить в условиях площадок и во сколько обойдётся подготовка ещё до первого пополнения.</div></li>
+        <li><div><strong>Работа с подарком.</strong> Покажем на экране последовательность действий. В PDF соберём те же шаги, чтобы ты мог свериться на телефоне или ПК.</div></li>
+        <li><div><strong>Итог.</strong> Сведём в одну запись вложение, продажу, комиссии и фактический вывод. Отдельно отметим подарки, которые ещё не проданы.</div></li>
+      </ol>
+    </section>
+
+    <section class="chapter ledger" aria-labelledby="result-title">
+      <h2 id="result-title">Что считать прибылью?</h2>
+      <p>Цена подарка на витрине ещё может измениться. Когда круг закрыт, сравниваем две суммы: <b>сколько вернулось на руки</b> после всех комиссий и сколько ушло на пополнение и подготовку. Разница показывает прибыль или убыток.</p>
+    </section>
+
+    <details open><summary>Подойдёт ли мне такая работа?</summary><p>Здесь много повторений. Ты проходишь один и тот же порядок действий и каждый раз записываешь результат. Если тебе нравится разбираться в цифрах и спокойно выполнять знакомые шаги, такой формат может подойти.</p></details>
+    <details><summary>Насколько результат зависит от удачи?</summary><p>Случайность в игре остаётся. Расчёт помогает понять размер риска и вовремя увидеть убыток. Даже точное повторение действий команды может закончиться потерей пополнения.</p></details>
+    <details><summary>Что я получу после запуска?</summary><p>Готовим пошаговую методику в PDF и видеоуроки с показом экрана. По PDF удобно сверять действия, а в записи можно поставить нужный момент на паузу.</p></details>
     <a class="action" href="https://t.me/nftpodarok27_bot?start=get_course">Получить курс <span class="arrow" aria-hidden="true">↗</span></a>
-    <details open><summary>Что внутри PDF?</summary><p>Порядок действий, расходы на каждом шаге и расчёт суммы после вывода. Отдельно — что делать с подарками, которые ещё в инвентаре.</p></details>
-    <details><summary>Кому подойдёт?</summary><p>Тем, кто встречал игры с подарками в Telegram и хочет разобраться, сколько стоит участие и где можно потерять деньги.</p></details>
-    <details><summary>Как получить файл?</summary><p>После открытия продаж бот пришлёт PDF в чат при подтверждении оплаты. Файл можно сохранить на телефон.</p></details>
     <footer><b>18+</b> В игре можно потерять всё пополнение.</footer>
   </main>
+  <script>
+    const frame = document.querySelector('.portrait');
+    const recording = frame.dataset.videoSrc.trim();
+    if (recording) {
+      const video = frame.querySelector('video');
+      const poster = frame.querySelector('.poster');
+      poster.hidden = true;
+      video.hidden = false;
+      video.addEventListener('error', () => {
+        video.hidden = true;
+        poster.querySelector('span').textContent = 'Видео временно недоступно';
+        poster.hidden = false;
+      });
+      video.src = recording;
+    }
+  </script>
 </body>
 </html>
