@@ -6,30 +6,7 @@
   <meta name="theme-color" content="#122e52">
   <title>Темка на подарках — о курсе</title>
   <link rel="preload" href="assets/rubik.woff2" as="font" type="font/woff2" crossorigin>
-  <style>
-    @font-face{font-family:Rubik;src:url("assets/rubik.woff2") format("woff2");font-weight:300 900;font-display:swap}
-    @font-face{font-family:Manrope;src:url("assets/manrope.woff2") format("woff2");font-weight:200 800;font-display:swap}
-    :root{color-scheme:light;--ink:#11293e;--muted:#415a6c;--line:#cbd9df;--ice:#f2f7f8;--blue:#174e83;background:var(--ice);color:var(--ink);font:500 16px/1.48 Manrope,system-ui,sans-serif}
-    *{box-sizing:border-box}body{margin:0}main{width:min(100%,540px);margin:auto;padding:0 clamp(16px,5vw,26px) calc(105px + env(safe-area-inset-bottom))}
-    h1,h2,p,figure,dl,dd{margin:0}.mast{display:flex;justify-content:space-between;align-items:center;min-height:53px;font-size:13px;font-weight:800}.mast small{color:var(--muted);font-size:12px}
-    .showcase{background:radial-gradient(ellipse at 70% 34%,#275d8c 0%,#143c65 43%,#102d50 82%);border-radius:22px;position:relative;overflow:hidden;color:#f2fcff;isolation:isolate;min-height:210px}
-    .showcase::before,.showcase::after{content:"";position:absolute;z-index:-1;top:15%;left:33%;width:75%;height:43%;border:1px solid #a1e2ff51;border-radius:100%;transform:rotate(-25deg)}
-    .showcase::after{width:91%;height:56%;left:26%;top:9%;border-color:#a1e2ff24}
-    .showcase .model{position:absolute;top:15px;left:17px;font-size:12px;letter-spacing:.025em;color:#d9eeff}
-    .main-gift{position:absolute;right:3%;top:0;width:min(51%,225px);height:83%;object-fit:contain;filter:drop-shadow(0 6px 6px #001c3a55)}
-    .collection{position:absolute;left:17px;bottom:67px;max-width:48%;font:650 clamp(23px,6.5vw,32px)/1.01 Rubik,sans-serif;letter-spacing:-.03em}
-    .gifts{position:absolute;left:15px;bottom:12px;display:flex;gap:6px}.gift-btn{width:43px;height:40px;border-radius:11px;border:1px solid #ffffff50;background:#ffffff11;cursor:pointer;padding:2px}.gift-btn[aria-pressed=true]{border:2px solid #b5edff;background:#cdf1ff38}.gift-btn img{display:block;width:100%;height:100%;object-fit:contain}
-    .original{position:absolute;bottom:20px;right:14px;color:#dcf4ff;font-size:12px;text-underline-offset:3px}
-    .intro{padding:21px 0 17px}.intro h1{font:650 clamp(35px,8.7vw,50px)/1.02 Rubik,sans-serif;letter-spacing:-.038em;text-wrap:balance;margin:0 0 12px}.intro h1 span{color:var(--blue)}.intro p{font-size:16px;max-width:44ch}.intro p+p{margin-top:8px;color:var(--muted)}
-    .video-block{background:#e1edf0;border-radius:20px;padding:12px;display:grid;grid-template-columns:minmax(100px,39%) 1fr;gap:15px;align-items:center}.portrait{aspect-ratio:9/16;position:relative;border-radius:12px;overflow:hidden;background:#142f48}
-    .poster{position:absolute;inset:0;display:flex;align-items:flex-end;padding:10px;background:linear-gradient(157deg,#76c2d5 0%,#16486e 44%,#0e334e 48%,#2c7890 48.5%,#123a5a 65%,#102b44 100%)}
-    .poster::before,.poster::after{position:absolute;content:"";width:140%;height:49%;left:-24%;top:18%;transform:rotate(-32deg);border:1px solid #defbff94;border-radius:50%}.poster::after{top:26%;border-color:#defbff62}
-    .poster span{position:relative;border-radius:5px;background:#0c243be8;color:white;font-size:11px;padding:3px 6px}
-    video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#101b25}.video-block figcaption{min-width:0}h2{font:600 clamp(21px,5.4vw,27px)/1.08 Rubik,sans-serif;letter-spacing:-.025em;margin-bottom:8px}.video-block p,.materials dd,.community p{font-size:15px;color:var(--muted)}
-    .materials{margin:25px 0 0}.materials dl>div{padding:11px 0;border-bottom:1px solid var(--line)}.materials dt{font-weight:800;margin-bottom:2px}.community{margin:20px 0 0;padding:16px;border-radius:16px;background:#dcebf6}.community h2{color:#17466d}
-    .note{font-size:12px;line-height:1.45;color:#526373;margin-top:16px}.dock{position:fixed;z-index:3;inset:auto 0 0;background:#f2f7f8f5;border-top:1px solid var(--line);backdrop-filter:blur(8px);padding:10px 16px max(11px,env(safe-area-inset-bottom))}.action{display:flex;margin:auto;max-width:488px;min-height:49px;align-items:center;justify-content:space-between;padding:11px 18px;font:650 16px Rubik,sans-serif;text-decoration:none;background:#154c7c;color:#fff;border-radius:15px}.action span{font-size:24px}.action:hover{background:#10385f}.action:active{transform:translateY(1px)}:focus-visible{outline:3px solid #f3a133;outline-offset:3px}[hidden]{display:none!important}
-    @media(min-width:480px){.showcase{min-height:233px}.video-block{grid-template-columns:150px 1fr}}
-  </style>
+  <link rel="stylesheet" href="assets/crystal.css">
 </head>
 <body><main>
   <header class="mast">Темка на подарках <small>О курсе · 18+</small></header>
@@ -39,9 +16,9 @@
       <img class="main-gift" id="art" width="288" height="288" src="assets/ring-motion.webp" alt="Diamond Ring, модель Silver Star"></picture>
     <figcaption class="collection" id="collection" aria-live="polite">Diamond Ring</figcaption>
     <div class="gifts" role="group" aria-label="Выбрать подарок">
-      <button class="gift-btn" type="button" aria-label="Diamond Ring" aria-pressed="true" data-key="ring"><img src="assets/ring.webp" alt=""></button>
-      <button class="gift-btn" type="button" aria-label="Precious Peach" aria-pressed="false" data-key="peach"><img src="assets/peach.webp" alt=""></button>
-      <button class="gift-btn" type="button" aria-label="Plush Pepe" aria-pressed="false" data-key="yellow-hug"><img src="assets/yellow-hug.webp" alt=""></button>
+      <button class="gift-btn" type="button" aria-label="Diamond Ring" aria-pressed="true" data-key="ring" data-model="Silver Star" data-number="1" data-slug="DiamondRing-1"><img src="assets/ring.webp" alt=""></button>
+      <button class="gift-btn" type="button" aria-label="Precious Peach" aria-pressed="false" data-key="peach" data-model="Bumblebee" data-number="1" data-slug="PreciousPeach-1"><img src="assets/peach.webp" alt=""></button>
+      <button class="gift-btn" type="button" aria-label="Plush Pepe" aria-pressed="false" data-key="yellow-hug" data-model="Yellow Hug" data-number="900" data-slug="PlushPepe-900"><img src="assets/yellow-hug.webp" alt=""></button>
     </div>
     <a class="original" id="original" href="https://t.me/nft/DiamondRing-1">Оригинал ↗</a>
   </figure>
@@ -62,27 +39,8 @@
   <section class="community"><h2>Комьюнити и поддержка 24/7</h2><p>Возник вопрос посреди урока? Напиши команде, укажи шаг или приложи скриншот. Поможем разобраться и продолжить. В сообществе можно обсудить опыт с другими участниками.</p></section>
   <p class="note">18+ · Итог зависит от условий игры и цены продажи подарка.</p>
 </main><div class="dock"><a class="action" href="https://t.me/nftpodarok27_bot?start=get_course">Получить курс <span aria-hidden="true">↗</span></a></div>
+<script src="assets/gift-showcase.js"></script>
 <script>
-  const gifts = {
-    ring: ['Diamond Ring','Silver Star','1','DiamondRing-1'],
-    peach: ['Precious Peach','Bumblebee','1','PreciousPeach-1'],
-    'yellow-hug': ['Plush Pepe','Yellow Hug','900','PlushPepe-900']
-  };
-  const buttons = document.querySelectorAll('.gift-btn');
-  for (const button of buttons) {
-    button.addEventListener('click', () => {
-      const key = button.dataset.key;
-      const [name, model, number, slug] = gifts[key];
-      for (const choice of buttons) choice.setAttribute('aria-pressed', String(choice === button));
-      document.querySelector('#still').srcset = 'assets/' + key + '.webp';
-      const art = document.querySelector('#art');
-      art.src = 'assets/' + key + '-motion.webp';
-      art.alt = name + ', модель ' + model;
-      document.querySelector('#model').textContent = model + ' · № ' + number;
-      document.querySelector('#collection').textContent = name;
-      document.querySelector('#original').href = 'https://t.me/nft/' + slug;
-    });
-  }
   const frame = document.querySelector('.portrait');
   const recording = frame.dataset.videoSrc.trim();
   if (recording) {
