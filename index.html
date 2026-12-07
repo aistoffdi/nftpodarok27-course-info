@@ -3,42 +3,62 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#14121b">
   <title>Темка на подарках — о курсе</title>
+  <link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
   <style>
-    * { box-sizing: border-box }
-    html { color-scheme: dark; background: #210f16; color: #fff2dd; font: 17px/1.48 -apple-system, system-ui, sans-serif }
-    body { margin: 0 }
-    main { max-width: 640px; margin: auto; padding-bottom: max(28px,env(safe-area-inset-bottom)) }
-    header { background: #2a0a13; position: relative; overflow: hidden }
-    header img { display: block; width: 100%; max-height: 430px; object-fit: cover; object-position: center 38% }
-    .content { padding: 22px clamp(20px,5vw,36px) 0 }
-    h1 { font: 500 clamp(43px,9vw,67px)/.99 Georgia,serif; margin: 0 0 18px; letter-spacing: -.035em }
-    h1 em { color: #ffc97b; font-weight: normal }
-    p { margin: 0 0 20px }
-    .format { font-size: 15px; color: #eccba5 }
-    details { border-top: 1px solid #63414b }
-    details:last-of-type { border-bottom: 1px solid #63414b }
-    summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer; min-height: 56px; padding: 10px 0; font-weight: 650; list-style: none }
+    @font-face { font-family: Manrope; src:url("assets/manrope.woff2") format("woff2"); font-weight:200 800; font-display:swap }
+    :root { color-scheme:dark; background:#14121b; color:#f8f6fc; font:500 16px/1.53 Manrope,-apple-system,system-ui,sans-serif; --lime:#dbfa80; --muted:#c5c0d0 }
+    * { box-sizing:border-box }
+    body { margin:0 }
+    main { max-width:540px; margin:auto; padding: max(20px,env(safe-area-inset-top)) clamp(16px,5vw,28px) max(32px,env(safe-area-inset-bottom)) }
+    ::selection { background:var(--lime); color:#171923 }
+    :focus-visible { outline:3px solid var(--lime); outline-offset:4px }
+    .gift { position:relative; isolation:isolate; display:grid; overflow:hidden; min-height:177px; margin:0; border-radius:20px; background:radial-gradient(ellipse at 68% 2%,#c2bbf7 0%,#a397e5 46%,#8278c1 100%); color:#252035 }
+    .gift::before, .gift::after { content:""; position:absolute; z-index:-1; border:1px solid #e8e4ff70; border-radius:50%; width:280px; height:280px; top:-54%; left:27%; transform:rotate(-25deg) scaleX(.72) }
+    .gift::after { width:330px; height:330px; top:-66%; left:25% }
+    .identity { align-self:end; position:relative; z-index:1; padding:18px 0 17px 18px; width:max-content; pointer-events:none }
+    .identity strong { font-size:clamp(23px,6.6vw,32px); line-height:1.04; letter-spacing:-.04em }
+    .identity small { display:block; font-size:12px; font-weight:700; margin-top:5px }
+    .number { position:absolute; top:14px; left:18px; font-size:13px; font-weight:800; letter-spacing:.03em; font-variant-numeric:tabular-nums }
+    .gift img { position:absolute; right:1.5%; top:50%; transform:translateY(-50%) rotate(5deg); width:min(52%,210px); aspect-ratio:1; object-fit:contain; filter:drop-shadow(0 6px 5px #33294c44) }
+    h1 { margin:24px 0 12px; font-size:clamp(43px,11vw,62px); font-weight:800; line-height:.97; letter-spacing:-.04em }
+    h1 span { color:var(--lime) }
+    .intro { margin:0; max-width:38ch; color:#e7e2ee; font-size:17px }
+    .action { display:flex; align-items:center; justify-content:space-between; min-height:52px; border-radius:13px; margin:19px 0 24px; padding:11px 17px; background:var(--lime); color:#1e2215; text-decoration:none; font-weight:800; transition:background .15s,transform .15s }
+    .action:hover { background:#e9ffad }
+    .action:active { transform:scale(.986) }
+    .arrow { font:24px/1 Manrope,sans-serif }
+    details { border-top:1px solid #403a48 }
+    details:last-of-type { border-bottom:1px solid #403a48 }
+    summary { cursor:pointer; display:flex; align-items:center; justify-content:space-between; gap:1em; min-height:52px; padding:11px 0; font-weight:750; list-style:none }
     summary::-webkit-details-marker { display:none }
-    summary::after { content: '+'; color: #ffc97b; font: 26px/1 sans-serif }
-    details[open] summary::after { content: '−' }
-    summary:focus-visible { outline: 2px solid #ffc97b; outline-offset: 3px }
-    details p { color: #f0dfda; margin: 0 0 18px }
-    footer { margin-top: 22px; color: #d7bec2; font-size: 14px }
+    summary::after { content:'+'; color:#c2b0ef; font-size:23px; font-weight:500; line-height:1 }
+    details[open] summary::after { content:'−' }
+    details p { margin:0 20px 16px 0; color:var(--muted); font-size:15px }
+    footer { display:flex; align-items:baseline; gap:10px; font-size:12px; line-height:1.4; color:var(--muted); margin-top:16px }
+    footer b { color:#eee8fa; font-weight:750 }
+    @media(min-width:450px) { .gift { min-height:197px } }
+    @media(prefers-reduced-motion:reduce) { .action { transition:none } }
   </style>
 </head>
 <body>
   <main>
-    <header><img src="./pepe.jpg" width="810" height="705" style="height:auto" alt="Жёлтый плюшевый Pepe с красным сердцем"></header>
-    <section class="content" aria-labelledby="course-title">
-      <h1 id="course-title">Темка<br><em>на подарках</em></h1>
-      <p class="format">PDF-курс · Для взрослых, 18+</p>
-      <p>Одна методика работы с NFT-подарками в Telegram. Команда разбирает, какие действия повторяет и как считает результат после вывода.</p>
-      <details open><summary>Что внутри курса?</summary><p>Порядок действий от пополнения до продажи подарка. Разберём, как учесть комиссии и посчитать итог, когда часть подарков ещё в инвентаре.</p></details>
-      <details><summary>Кому подойдёт?</summary><p>Тем, кто уже встречал игры с подарками в Telegram и хочет понять, как оценить расходы и риск потери пополнения.</p></details>
-      <details><summary>Как получить материал?</summary><p>После открытия продаж курс будет доступен в боте по кнопке «Получить курс». Вся методика собрана в одном PDF, который можно сохранить на телефон.</p></details>
-      <footer>В игре можно потерять пополнение целиком.</footer>
-    </section>
+    <figure class="gift" aria-label="Коллекционный подарок Plush Pepe номер 900, модель Yellow Hug">
+      <span class="number">№ 900</span>
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="assets/yellow-hug.webp">
+        <img src="assets/yellow-hug-motion.webp" width="340" height="340" alt="">
+      </picture>
+      <figcaption class="identity"><strong>Plush Pepe</strong><small>Yellow Hug</small></figcaption>
+    </figure>
+    <h1>Темка<br><span>на подарках</span></h1>
+    <p class="intro">Весь путь подарка в одном PDF. Разберём, что команда делает после пополнения и как считает результат после продажи.</p>
+    <a class="action" href="https://t.me/nftpodarok27_bot?start=get_course">Получить курс <span class="arrow" aria-hidden="true">↗</span></a>
+    <details open><summary>Что внутри PDF?</summary><p>Порядок действий, расходы на каждом шаге и расчёт суммы после вывода. Отдельно — что делать с подарками, которые ещё в инвентаре.</p></details>
+    <details><summary>Кому подойдёт?</summary><p>Тем, кто встречал игры с подарками в Telegram и хочет разобраться, сколько стоит участие и где можно потерять деньги.</p></details>
+    <details><summary>Как получить файл?</summary><p>После открытия продаж бот пришлёт PDF в чат при подтверждении оплаты. Файл можно сохранить на телефон.</p></details>
+    <footer><b>18+</b> В игре можно потерять всё пополнение.</footer>
   </main>
 </body>
 </html>
