@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Темка на подарках — о курсе</title>
+  <style>
+    * { box-sizing: border-box }
+    html { color-scheme: dark; background: #210f16; color: #fff2dd; font: 17px/1.48 -apple-system, system-ui, sans-serif }
+    body { margin: 0 }
+    main { max-width: 640px; margin: auto; padding-bottom: max(28px,env(safe-area-inset-bottom)) }
+    header { background: #2a0a13; position: relative; overflow: hidden }
+    header img { display: block; width: 100%; max-height: 430px; object-fit: cover; object-position: center 38% }
+    .content { padding: 22px clamp(20px,5vw,36px) 0 }
+    h1 { font: 500 clamp(43px,9vw,67px)/.99 Georgia,serif; margin: 0 0 18px; letter-spacing: -.035em }
+    h1 em { color: #ffc97b; font-weight: normal }
+    p { margin: 0 0 20px }
+    .format { font-size: 15px; color: #eccba5 }
+    details { border-top: 1px solid #63414b }
+    details:last-of-type { border-bottom: 1px solid #63414b }
+    summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; cursor: pointer; min-height: 56px; padding: 10px 0; font-weight: 650; list-style: none }
+    summary::-webkit-details-marker { display:none }
+    summary::after { content: '+'; color: #ffc97b; font: 26px/1 sans-serif }
+    details[open] summary::after { content: '−' }
+    summary:focus-visible { outline: 2px solid #ffc97b; outline-offset: 3px }
+    details p { color: #f0dfda; margin: 0 0 18px }
+    footer { margin-top: 22px; color: #d7bec2; font-size: 14px }
+  </style>
+</head>
+<body>
+  <main>
+    <header><img src="./pepe.jpg" width="810" height="705" style="height:auto" alt="Жёлтый плюшевый Pepe с красным сердцем"></header>
+    <section class="content" aria-labelledby="course-title">
+      <h1 id="course-title">Темка<br><em>на подарках</em></h1>
+      <p class="format">PDF-курс · Для взрослых, 18+</p>
+      <p>Одна методика работы с NFT-подарками в Telegram. Команда разбирает, какие действия повторяет и как считает результат после вывода.</p>
+      <details open><summary>Что внутри курса?</summary><p>Порядок действий от пополнения до продажи подарка. Разберём, как учесть комиссии и посчитать итог, когда часть подарков ещё в инвентаре.</p></details>
+      <details><summary>Кому подойдёт?</summary><p>Тем, кто уже встречал игры с подарками в Telegram и хочет понять, как оценить расходы и риск потери пополнения.</p></details>
+      <details><summary>Как получить материал?</summary><p>После открытия продаж курс будет доступен в боте по кнопке «Получить курс». Вся методика собрана в одном PDF, который можно сохранить на телефон.</p></details>
+      <footer>В игре можно потерять пополнение целиком.</footer>
+    </section>
+  </main>
+</body>
+</html>
